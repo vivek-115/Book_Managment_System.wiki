@@ -19,5 +19,6 @@ Once the application is running, you can interact with the backend using tools l
 _**Limitations**_
 **No Frontend:** This project currently does not include a frontend interface. You can use tools like Postman to test the API endpoints.
 
-![image](https://github.com/user-attachments/assets/4d556a71-1d11-4aca-b1c1-645296471d55)
+
+![image](https://github.com/user-attachments/assets/8ca9e668-cc92-447a-be81-85ebdc2fb587)
 
