@@ -20,5 +20,6 @@ _**Limitations**_
 **No Frontend:** This project currently does not include a frontend interface. You can use tools like Postman to test the API endpoints.
 
 
-![image](https://github.com/user-attachments/assets/8ca9e668-cc92-447a-be81-85ebdc2fb587)
+![GitImg](https://github.com/user-attachments/assets/78a54a90-4f72-4e0b-a0a7-3d1e29ce7be7)
+
 
